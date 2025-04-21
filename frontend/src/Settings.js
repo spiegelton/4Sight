@@ -25,6 +25,9 @@ const DEFAULT_REVIEW_VALUES = {
   Grooming: ["unkempt", "unclear"],
   "Image Quality": ["low", "blurry", "unclear"],
   "Lighting Condition": ["low light", "backlit", "unclear"],
+  "Additional Checks": [
+    "Airforce Uniform", "Animals", "Army Uniform", "Auto Rickshaw", "Bean bag", "Bed", "Bicycle", "Bike", "Black Coat", "Blackboard", "Bullock Cart", "Bungalow", "Bus", "Cab", "Car", "Car Interiors", "Chair", "Chef Uniform", "Chef's Hat", "Chemist", "CISF Uniform", "Cloth Rack", "Coin Pouch", "Construction Work", "Cubicles", "Desk", "Food Cart", "Food Stall", "Footpath", "Formal Clothes", "Fridge", "Garage", "Garden", "Gas Stove", "General Store", "Green Screen", "Grocery Store", "Gym Helmet", "Hut", "Kitchen", "Laptop", "Macbook", "Meeting Room", "Mobiles", "Monitors", "Navy Uniform", "Open Field", "Plastic Chair", "Police Uniform", "Rapid Metro", "Shop", "Store", "Suit", "Supermarket", "Swiggy Tshirt", "Tea Kettle", "Tool box", "Topless", "Tractor", "Traffic Signal", "Trial Room", "Umbrella", "Underbshirt", "Ultracompany Tshirt", "Vanity Mirror", "Vegetables", "Warehouse", "Watchman Uniform", "Weighing Scale", "Whiteboard", "Zomato Tshirt", "none", "unclear"
+  ]
 };
 
 // Default allowed values for known parameters

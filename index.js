@@ -50,7 +50,7 @@ app.post('/api/analyze', async (req, res) => {
     // OpenAI expects images as data URLs
     const imageDataUrl = `data:image/jpeg;base64,${imageBase64}`;
     const completion = await openai.chat.completions.create({
-      model: "gpt-4.1-nano",
+      model: "gpt-4.1",
       messages: [
         {
           role: "system",
@@ -79,12 +79,13 @@ app.post('/api/analyze', async (req, res) => {
 // Serve static files from React build
 app.use(express.static(path.join(__dirname, 'build')));
 
-// SPA fallback: serve index.html for any unknown route
-app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'build', 'index.html'));
-});
-
+// Listen on the port provided by environment (for Firebase/Cloud Run)
 const PORT = process.env.PORT || 8080;
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
+});
+
+// SPA fallback: serve index.html for any unknown route
+app.get('*', (req, res) => {
+  res.sendFile(path.join(__dirname, 'build', 'index.html'));
 });
