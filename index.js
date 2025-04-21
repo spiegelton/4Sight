@@ -78,8 +78,13 @@ app.use(express.static(path.join(__dirname, 'frontend', 'build')));
 
 // Listen on the port provided by environment (for Firebase/Cloud Run)
 const PORT = process.env.PORT || 8080;
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`Server running on port ${PORT}`);
+});
+
+// Health check root route
+app.get('/', (req, res) => {
+  res.send('OK');
 });
 
 // SPA fallback: serve index.html for any unknown route
