@@ -15,7 +15,7 @@
     "openai": "^4.30.0"
   },
   "scripts": {
-    "build": "cd frontend && npm install && npm run build && rm -rf ../build && cp -r build ../build",
+    "build": "cd frontend && npm install && npm run build",
     "start": "node index.js"
   },
   "browserslist": {
