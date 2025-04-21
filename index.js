@@ -47,25 +47,25 @@ app.post('/api/analyze', async (req, res) => {
     }
     // OpenAI Vision API call (gpt-4-vision-preview)
     const response = await openai.chat.completions.create({
-      model: 'gpt-4-vision-preview',
+      model: 'gpt-4.1',
       messages: [
         {
           role: "system",
-          content: prompt
+          content: LLM_PROMPT
         },
         {
           role: "user",
           content: [
-            { type: "text", text: prompt },
-            { type: "image_url", image_url: { url: imageDataUrl } }
+            
+            { type: "image_url", image_url: { url: `data:image/jpeg;base64,${imageBase64}` } }
           ]
         }
       ],
       max_tokens: 1024
     });
-    const text = completion.choices?.[0]?.message?.content || '';
+    const text = response.choices?.[0]?.message?.content || '';
     let result = {};
-    try { result = JSON.parse(text); } catch { result = { raw: text, openaiRaw: completion }; }
+    try { result = JSON.parse(text); } catch { result = { raw: text, openaiRaw: response }; }
     res.json(result);
   } catch (err) {
     console.error('OpenAI Vision error:', err?.response?.data || err.message);
@@ -74,7 +74,7 @@ app.post('/api/analyze', async (req, res) => {
 });
 
 // Serve static files from React build
-app.use(express.static(path.join(__dirname, 'build')));
+app.use(express.static(path.join(__dirname, 'frontend', 'build')));
 
 // Listen on the port provided by environment (for Firebase/Cloud Run)
 const PORT = process.env.PORT || 8080;
@@ -84,5 +84,5 @@ app.listen(PORT, () => {
 
 // SPA fallback: serve index.html for any unknown route
 app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'build', 'index.html'));
+  res.sendFile(path.join(__dirname, 'frontend', 'build', 'index.html'));
 });
