@@ -64,12 +64,22 @@ function App() {
     setLoading(true);
     setError("");
     setParams(null);
-    const formData = new FormData();
-    formData.append("file", file);
+    const toBase64 = file => new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.readAsDataURL(file);
+      reader.onload = () => {
+        // Remove data URL prefix
+        const base64 = reader.result.split(',')[1];
+        resolve(base64);
+      };
+      reader.onerror = error => reject(error);
+    });
+    const imageBase64 = await toBase64(file);
     try {
-      const res = await fetch("http://localhost:8000/analyze", {
+      const res = await fetch("/api/analyze", {
         method: "POST",
-        body: formData,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ image: imageBase64 }),
       });
       if (!res.ok) {
         const err = await res.json();
