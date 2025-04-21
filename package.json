@@ -15,6 +15,7 @@
     "openai": "^4.30.0"
   },
   "scripts": {
+    "prestart": "cd frontend && npm install && npm run build",
     "build": "cd frontend && npm install && npm run build",
     "start": "node index.js"
   },
