@@ -42,7 +42,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-@app.post("/analyze")
+@app.post("/api/analyze")
 async def analyze_selfie(file: UploadFile = File(...)):
     """
     Receives an image file, sends it to Gemini (Google's multimodal LLM), and returns the extracted parameters as JSON.
@@ -96,18 +96,18 @@ def save_settings(settings):
         with open(SETTINGS_FILE, "w") as f:
             json.dump(settings, f, indent=2)
 
-@app.get("/settings")
+@app.get("/api/settings")
 def get_settings():
     """Return all user settings (params, reviewValues, allowedValues)"""
     return load_settings()
 
-@app.post("/settings")
+@app.post("/api/settings")
 def update_settings(new_settings: dict):
     """Update and persist all user settings"""
     save_settings(new_settings)
     return {"status": "success"}
 
 # Health check endpoint
-@app.get("/")
+@app.get("/api/")
 def root():
     return {"message": "4Sight backend running."}

@@ -67,7 +67,7 @@ function App() {
     const formData = new FormData();
     formData.append("file", file);
     try {
-      const res = await fetch("http://localhost:8000/analyze", {
+      const res = await fetch("/api/analyze", {
         method: "POST",
         body: formData,
       });
