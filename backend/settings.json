@@ -1,0 +1,46 @@
+{
+  "params": [
+    "Attire",
+    "Background",
+    "Facial Expression",
+    "Head Pose",
+    "Presence of Additional Faces",
+    "Accessories",
+    "Grooming",
+    "Image Quality",
+    "Lighting Condition",
+    "Liveness Indicator",
+    "Facial Alignment",
+    "Additional Checks"
+  ],
+  "reviewValues": {
+    "Attire": ["mismatched", "unclear"],
+    "Background": ["inconsistent", "unclear"],
+    "Facial Expression": ["anxious", "distracted", "unclear"],
+    "Head Pose": ["tilted", "off-center", "unnatural"],
+    "Presence of Additional Faces": ["yes"],
+    "Accessories": ["unusual", "obscured", "unclear"],
+    "Grooming": ["unkempt", "unclear"],
+    "Image Quality": ["low", "blurry", "unclear"],
+    "Lighting Condition": ["low light", "backlit", "unclear"],
+    "Additional Checks": [
+      "Airforce Uniform", "Animals", "Army Uniform", "Auto Rickshaw", "Bean bag", "Bed", "Bicycle", "Bike", "Black Coat", "Blackboard", "Bullock Cart", "Bungalow", "Bus", "Cab", "Car", "Car Interiors", "Chair", "Chef Uniform", "Chef's Hat", "Chemist", "CISF Uniform", "Cloth Rack", "Coin Pouch", "Construction Work", "Cubicles", "Desk", "Food Cart", "Food Stall", "Footpath", "Formal Clothes", "Fridge", "Garage", "Garden", "Gas Stove", "General Store", "Green Screen", "Grocery Store", "Gym Helmet", "Hut", "Kitchen", "Laptop", "Macbook", "Meeting Room", "Mobiles", "Monitors", "Navy Uniform", "Open Field", "Plastic Chair", "Police Uniform", "Rapid Metro", "Shop", "Store", "Suit", "Supermarket", "Swiggy Tshirt", "Tea Kettle", "Tool box", "Topless", "Tractor", "Traffic Signal", "Trial Room", "Umbrella", "Underbshirt", "Ultracompany Tshirt", "Vanity Mirror", "Vegetables", "Warehouse", "Watchman Uniform", "Weighing Scale", "Whiteboard", "Zomato Tshirt", "none", "unclear"
+    ]
+  },
+  "allowedValues": {
+    "Attire": ["formal", "casual", "uniform", "mismatched", "unclear"],
+    "Background": ["home", "office", "shop", "outdoor", "studio", "inconsistent", "unclear"],
+    "Facial Expression": ["neutral", "smiling", "anxious", "distracted", "unclear"],
+    "Head Pose": ["frontal", "side", "tilted", "downward", "upward", "off-center", "unnatural", "unclear"],
+    "Presence of Additional Faces": ["yes", "no", "unclear"],
+    "Accessories": ["none", "eyewear", "headphones", "cap", "luxury item", "unusual", "obscured", "unclear"],
+    "Grooming": ["well-groomed", "unkempt", "average", "unclear"],
+    "Image Quality": ["high", "medium", "low", "blurry", "dark", "overexposed", "unclear"],
+    "Lighting Condition": ["natural", "artificial", "low light", "backlit", "unclear"],
+    "Liveness Indicator": ["natural posture", "forced", "static", "unclear"],
+    "Facial Alignment": ["aligned", "off-center", "distorted", "unclear"],
+    "Additional Checks": [
+      "Airforce Uniform", "Animals", "Army Uniform", "Auto Rickshaw", "Bean bag", "Bed", "Bicycle", "Bike", "Black Coat", "Blackboard", "Bullock Cart", "Bungalow", "Bus", "Cab", "Car", "Car Interiors", "Chair", "Chef Uniform", "Chef's Hat", "Chemist", "CISF Uniform", "Cloth Rack", "Coin Pouch", "Construction Work", "Cubicles", "Desk", "Food Cart", "Food Stall", "Footpath", "Formal Clothes", "Fridge", "Garage", "Garden", "Gas Stove", "General Store", "Green Screen", "Grocery Store", "Gym Helmet", "Hut", "Kitchen", "Laptop", "Macbook", "Meeting Room", "Mobiles", "Monitors", "Navy Uniform", "Open Field", "Plastic Chair", "Police Uniform", "Rapid Metro", "Shop", "Store", "Suit", "Supermarket", "Swiggy Tshirt", "Tea Kettle", "Tool box", "Topless", "Tractor", "Traffic Signal", "Trial Room", "Umbrella", "Underbshirt", "Ultracompany Tshirt", "Vanity Mirror", "Vegetables", "Warehouse", "Watchman Uniform", "Weighing Scale", "Whiteboard", "Zomato Tshirt", "none", "unclear"
+    ]
+  }
+}
